@@ -1,0 +1,10 @@
+wafer.jpg
+
+# ignore all files in any directory named images
+images/
+
+# only ignore the TODO file in the current directory, not subdir/TODO
+/TODO
+
+# ignore all .pdf files in the doc/ directory and any of its subdirectories
+doc/**/*.pdf
